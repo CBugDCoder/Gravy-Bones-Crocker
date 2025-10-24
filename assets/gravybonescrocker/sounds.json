@@ -1,0 +1,10 @@
+{
+    "yeah_boi": {
+	"subtitle": "Yeah Boiiiiiiiiiiiiiii",
+        "sounds": ["gravybonescrocker:yeah_boi"]
+    },
+    "helecopters_need_steering_wheels": {
+	"subtitle": "Helecopters need steering wheels",
+        "sounds": ["gravybonescrocker:helecopters_need_steering_wheels"]
+    }
+}
